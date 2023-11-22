@@ -8,8 +8,9 @@ I've been tasked with is finding Pick Developers of varying flavours to staff an
 
 My aims, here on Github, are to:
  - Professionally network with Pick Developers
- - Discuss career plans and the potential to move
- -  - Gain their advice on locating graduate to entry level people
+ - Understand career trajectories, potential/consequence of a move, salary tolerances in view of a potential move
+ - Identify skillsets of graduate to entry level people who may move to Pick as a short to medium term career move
+ - Most importantly, I'd like to learn the most similar versions of Pick, to then know which developers would find the easiest journey transitioning to an IBM mainframe
 
 
 
