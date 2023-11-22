@@ -1,4 +1,4 @@
-As many of you know, the Pick Operating System was and unsolicited software offering by Richard Pick et al, back in the 60s.
+As many of you know, the Pick Operating System was an unsolicited software offering by Richard Pick et al, back in the 60s.
 Many companies have adapted and upgraded this basic language in to a sprawling number of variations.
 The most recent being only distant relations to 
 I'm thinking it's a bit like Latin... Dead apart from a few enthusiasts.
